@@ -64,6 +64,7 @@ part of the product, not an embarrassment hidden from the report.
 ## Evidence
 
 - Repo: https://github.com/Bidan11/triage-minion
+- Demo video (2:22, public): https://youtu.be/CatYoPCl5io
 - The run filmed for the current demo video (recorded 2026-11-24;
   model recorded 10/10 decisions itself, no repairs):
   `report.live-model-v4.md`
