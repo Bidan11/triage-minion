@@ -117,7 +117,9 @@ python app.py --offline --input sample_issues.json --output report.md
 Saved artifacts from real runs of the current design — open them and
 check the agent's verdicts against the issues themselves:
 
-- `report.live-model-v4.md` — **the run filmed for the current demo
+- **Demo video (2:22):** https://youtu.be/CatYoPCl5io — a real
+  model-backed run with AI voiceover.
+  - `report.live-model-v4.md` — **the run filmed for the current demo
   video** (recorded 2026-11-24) on the fetched issue set
   (`real_issues_live.json`, #821–#803, fetched via the GitHub API on
   2026-11-20, when they were the newest OpenMinion issues). The model
